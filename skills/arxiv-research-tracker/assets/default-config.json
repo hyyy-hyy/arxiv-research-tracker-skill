@@ -1,0 +1,20 @@
+{
+  "research_topic": "文生图、扩散模型、多模态生成、图像生成模型和视觉语言模型",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "cs.CL"
+  ],
+  "keywords": [
+    "text-to-image",
+    "image generation",
+    "diffusion model",
+    "multimodal generation",
+    "vision-language model"
+  ],
+  "lookback_days": 4,
+  "max_results": 60,
+  "max_selected": 20,
+  "language": "zh-CN"
+}

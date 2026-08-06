@@ -1,0 +1,4 @@
+interface:
+  display_name: "arXiv Research Tracker"
+  short_description: "Find and summarize recent personalized arXiv research papers"
+  default_prompt: "Use $arxiv-research-tracker to find recent relevant arXiv papers and create a Chinese research digest."

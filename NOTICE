@@ -1,0 +1,12 @@
+arXiv Research Tracker Skill
+
+This repository packages an arXiv monitoring workflow as a Codex Skill. Its
+workflow design was inspired by gejifeng/daily-arxiv:
+https://github.com/gejifeng/daily-arxiv
+
+That upstream project is distributed under the MIT License. A copy of the
+upstream license and copyright notice is included at:
+skills/arxiv-research-tracker/references/upstream-license.txt
+
+This project is not affiliated with or endorsed by arXiv, Cornell University,
+or OpenAI.
